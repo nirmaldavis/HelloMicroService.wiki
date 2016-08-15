@@ -10,6 +10,11 @@ https://www.youtube.com/watch?v=PJ95WY2DqXo
 Building a Microservice using Node.js & Docker Part 2
 https://www.youtube.com/watch?v=lss2rZ3Ppuk&spfreload=1
 
+Intro to Docker Compose 2
+https://www.meetup.com/Containers-101-meetup/events/229496607/
+
+https://www.meetup.com/Containers-101-meetup/
+
 ### Docker commands
 
 To list of docker images
@@ -92,4 +97,13 @@ _**Error in mounting host windows directories into docker container **_
 
 By default, only the "c:\users\" directory is shared with the VirtualBox VM, so anything outside of that can't be used as a volume, unless you configured VirtualBox to share other directories
 
-Refer : https://github.com/docker/docker/issues/12751
+Refer : 
+
+https://github.com/docker/docker/issues/12751
+
+https://forums.docker.com/t/volume-mounts-in-windows-does-not-work/10693/93
+
+https://docs.docker.com/docker-for-windows/#docker-settings
+
+
+
